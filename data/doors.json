@@ -1,0 +1,18 @@
+{
+  "doors": [
+    {"name":"Uldaman, second door","continent":0,"north":-6611,"west":-3701,"map":1418},
+    {"name":"Stratholme, second door","continent":0,"north":3183.1,"west":-4039.4,"map":1423},
+    {"name":"City of Dalaran","continent":0,"north":394.7,"west":546.4,"map":1416},
+    {"name":"The Drowned City","continent":0,"north":-12351.9,"west":865.4,"map":1434},
+    {"name":"Blackmaw Hold","continent":1,"north":4218.5,"west":-5233.4,"map":1447},
+    {"name":"Hyjal Summit","continent":1,"north":5548.7,"west":-4039.1,"map":2482},
+    {"name":"Ruins of Lordaeron","continent":0,"north":1805.1,"west":178.5,"map":1458},
+    {"name":"Alcaz Prison","continent":1,"north":-2526.4,"west":-4926.7,"map":1445},
+    {"name":"The Shaper's Terrace","continent":1,"north":-6115.4,"west":-1242.7,"map":1449},
+    {"name":"Excavation Site: Wetlands","continent":0,"north":-3695.8,"west":-2365.9,"map":1437},
+    {"name":"Krol'dok Stronghold","continent":0,"north":-7672.7,"west":-3708,"map":2548},
+    {"name":"The Barrow Deeps","continent":1,"north":4859.9,"west":-3314.3,"map":2482},
+    {"name":"The Barrow Deeps","continent":1,"north":6305.3,"west":-3849,"map":1452},
+    {"name":"The Hall of Thanes","continent":0,"north":-4821.6,"west":-932,"map":1455}
+  ]
+}
